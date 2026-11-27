@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Bobina Player</title>
+<meta name="description" content="How Bobina Player handles your data: what stays on the Apple TV and what is sent to outside services.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="brand" href="../">Bobina Player</a>
+<nav><a href="../">Support</a><a href="../privacy/" aria-current="page">Privacy policy</a><a href="../fr/privacy/" hreflang="fr">Français</a></nav>
+</div>
+</header>
+<main class="wrap">
+<h1>Privacy policy</h1>
+<p><strong>Publisher</strong>: SELEGO B.V., Oudeschans 83 II, 1011 KW Amsterdam — <strong>Contact</strong>: info@bobina.app — <strong>Last updated</strong>: 27 November 2026</p>
+<h3>In short</h3>
+<p>Bobina is a video player for Apple TV. The app has <strong>no account, no ads, no analytics and no tracking</strong>, and <strong>sends no data to its publisher</strong>. Videos stay on the user's own server; the app streams them and keeps no lasting copy.</p>
+<h3>What stays on the Apple TV</h3>
+<ul><li>Source addresses, usernames and passwords (WebDAV, SMB, Jellyfin, Emby): in the device <strong>Keychain</strong>, this device only.</li><li>Settings, playback progress, watched titles, chosen tracks and subtitles, subtitle offsets: in the app's settings.</li><li>Rebuildable caches (file list, details, posters, video excerpts while playing, downloaded subtitles): in the app's temporary storage, which the system may clear.</li><li>The app does not access contacts, location, microphone, camera or photos. On the local network it looks for announced SMB shares (Bonjour) if the user allows local network access.</li></ul>
+<h3>What goes to outside services (only if the user uses them)</h3>
+<div class="table-wrap"><table><thead><tr><th>Service</th><th>Why</th><th>What is sent</th></tr></thead><tbody><tr><td><strong>TMDB</strong> (themoviedb.org)</td><td>posters, titles, summaries, cast</td><td>the title and year (or season and episode) taken from the file <strong>name</strong>; never the file or its folder</td></tr><tr><td><strong>OpenSubtitles</strong> (opensubtitles.com)</td><td>automatic subtitles</td><td>the file fingerprint (computed on its first and last megabytes + its size), the title, year, season and episode taken from the name; the OpenSubtitles username and password entered by the user</td></tr><tr><td><strong>TheIntroDB</strong> (theintrodb.org)</td><td>"skip intro" markers</td><td>the title's TMDB ID, season and episode; can be turned off (Settings &gt; Video player &gt; Skip intros and Skip recaps: Off)</td></tr><tr><td><strong>Demo films</strong>: Blender Foundation (download.blender.org) and Internet Archive (archive.org)</td><td>playing the three free films offered to try the app without a server</td><td>the playback requests for these films (byte ranges) and the Apple TV's <strong>IP address</strong>, only if the user adds this source and plays these films</td></tr></tbody></table></div>
+<p>The app uses <strong>its own API keys</strong> for TMDB and OpenSubtitles: they identify the application, not the user, and the user has nothing to enter. Without an OpenSubtitles account entered, subtitle downloads are anonymous (OpenSubtitles' limit: 5 per day per IP address).</p>
+<p>Each of these services also sees the Apple TV's <strong>IP address</strong>, like any website. Their own policies apply to what they receive. Searching subtitles in advance when the cursor rests on a file can be turned off (Settings &gt; Subtitles &gt; Prepare subtitles in advance). The user's own video server naturally receives the playback requests and the credentials the user gave it.</p>
+<h3>Erasing your data</h3>
+<p>Deleting the sources in Settings &gt; Sources, then deleting the app from the Apple TV, erases settings, progress and caches. The OpenSubtitles account is managed on opensubtitles.com.</p>
+<h3>Children</h3>
+<p>The app collects nothing about anyone; it is not specifically aimed at children.</p>
+<h3>Changes</h3>
+<p>Any change will be published here with its date.</p>
+</main>
+<footer class="wrap"><p>© 2026 SELEGO B.V.. Video player for Apple TV.</p></footer>
+</body>
+</html>

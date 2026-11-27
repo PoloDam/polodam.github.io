@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité — Bobina Player</title>
+<meta name="description" content="Comment Bobina Player traite vos données : ce qui reste sur l'Apple TV et ce qui part vers des services extérieurs.">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="brand" href="../../fr/">Bobina Player</a>
+<nav><a href="../../fr/">Assistance</a><a href="../../fr/privacy/" aria-current="page">Politique de confidentialité</a><a href="../../privacy/" hreflang="en">English</a></nav>
+</div>
+</header>
+<main class="wrap">
+<h1>Politique de confidentialité</h1>
+<p><strong>Éditeur</strong> : SELEGO B.V., Oudeschans 83 II, 1011 KW Amsterdam — <strong>Contact</strong> : info@bobina.app — <strong>Dernière mise à jour</strong> : 27 novembre 2026</p>
+<h3>En bref</h3>
+<p>Bobina est un lecteur vidéo pour Apple TV. L'app <strong>n'a pas de compte, pas de publicité, aucun outil de mesure d'audience ni de suivi</strong>, et <strong>n'envoie aucune donnée à son éditeur</strong>. Les vidéos restent sur le serveur de l'utilisateur ; l'app les lit en continu et n'en garde pas de copie durable.</p>
+<h3>Ce qui reste sur l'Apple TV</h3>
+<ul><li>Les adresses, identifiants et mots de passe des sources (serveur WebDAV, partage SMB, Jellyfin, Emby) : dans le <strong>Trousseau</strong> de l'appareil, réservés à cet appareil.</li><li>Les réglages, la progression de lecture, les titres « vus », les pistes et sous-titres choisis, les décalages de sous-titres : dans les réglages de l'app.</li><li>Des caches reconstructibles (liste des fichiers, fiches, affiches, extraits de vidéo en cours de lecture, sous-titres téléchargés) : dans le stockage temporaire de l'app, que le système peut vider.</li><li>L'app n'accède ni aux contacts, ni à la localisation, ni au micro, ni à la caméra, ni aux photos. Sur le réseau local, elle cherche les partages SMB annoncés (Bonjour) si l'utilisateur autorise l'accès au réseau local.</li></ul>
+<h3>Ce qui part vers des services extérieurs (seulement si l'utilisateur les utilise)</h3>
+<div class="table-wrap"><table><thead><tr><th>Service</th><th>Pourquoi</th><th>Ce qui est envoyé</th></tr></thead><tbody><tr><td><strong>TMDB</strong> (themoviedb.org)</td><td>affiches, titres, résumés, distribution</td><td>le titre et l'année (ou la saison et l'épisode) déduits du <strong>nom</strong> des fichiers ; jamais le fichier ni son dossier</td></tr><tr><td><strong>OpenSubtitles</strong> (opensubtitles.com)</td><td>sous-titres automatiques</td><td>l'empreinte du fichier (calculée sur ses premiers et derniers Mo + sa taille), le titre, l'année, la saison et l'épisode déduits du nom ; l'identifiant et le mot de passe du compte OpenSubtitles saisis par l'utilisateur</td></tr><tr><td><strong>TheIntroDB</strong> (theintrodb.org)</td><td>repères « passer l'intro »</td><td>l'identifiant TMDB du titre, la saison et l'épisode ; désactivable (Réglages &gt; Lecteur vidéo &gt; Passer les intros et Passer les résumés : Désactivé)</td></tr><tr><td><strong>Films de démonstration</strong> : Blender Foundation (download.blender.org) et Internet Archive (archive.org)</td><td>lire les trois films libres proposés pour essayer l'app sans serveur</td><td>les requêtes de lecture de ces films (plages d'octets) et l'<strong>adresse IP</strong> de l'Apple TV, seulement si l'utilisateur ajoute cette source et lit ces films</td></tr></tbody></table></div>
+<p>L'app utilise <strong>ses propres clés d'API</strong> pour TMDB et OpenSubtitles : ce sont des identifiants d'application, pas des données personnelles ; l'utilisateur n'a rien à saisir. Sans compte OpenSubtitles saisi, les téléchargements de sous-titres sont anonymes (limite d'OpenSubtitles : 5 par jour et par adresse IP).</p>
+<p>Chacun de ces services voit aussi l'<strong>adresse IP</strong> de l'Apple TV, comme tout site web. Leurs propres politiques s'appliquent à ce qu'ils reçoivent. La recherche de sous-titres d'avance au simple survol d'un fichier est désactivable (Réglages &gt; Sous-titres &gt; Préparer les sous-titres à l'avance). Le serveur de vidéos choisi par l'utilisateur reçoit, bien sûr, les requêtes de lecture et les identifiants que l'utilisateur lui a donnés.</p>
+<h3>Effacer ses données</h3>
+<p>Supprimer les sources dans Réglages &gt; Sources, puis supprimer l'app de l'Apple TV, efface réglages, progression et caches. Le compte OpenSubtitles, lui, se gère sur opensubtitles.com.</p>
+<h3>Enfants</h3>
+<p>L'app ne collecte rien sur personne ; elle ne s'adresse pas spécialement aux enfants.</p>
+<h3>Changements</h3>
+<p>Toute modification sera publiée ici, avec sa date.</p>
+</main>
+<footer class="wrap"><p>© 2026 SELEGO B.V.. Lecteur vidéo pour Apple TV.</p></footer>
+</body>
+</html>
